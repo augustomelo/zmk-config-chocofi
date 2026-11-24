@@ -60,7 +60,7 @@
         frow-n-naviation {
             bindings = <
   &kp F1         &kp F2        &kp F3        &kp F4         &none     &none   &kp HOME                &kp PAGE_DOWN   &kp PAGE_UP   &kp END
-  &hml LCTRL F5  &hml LALT F6  &hml LGUI F7  &hml LSHFT F8  &none     &none   &hmr LSHIFT LEFT_ARROW  &hmr RGUI DOWN  &hmr RALT UP  &hmr RCTRL RIGHT
+  &hml LCTRL F5  &hml LALT F6  &hml LGUI F7  &hml LSHFT F8  &none     &none   &hmr RSHIFT LEFT_ARROW  &hmr RGUI DOWN  &hmr RALT UP  &hmr RCTRL RIGHT
   &kp F9         &kp F10       &kp F11       &kp F12        &none     &none   &kp DEL                 &kp CAPS        &none         &none
                                &none         &none          &trans    &trans  &none                   &none
             >;

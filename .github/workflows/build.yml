@@ -20,17 +20,19 @@ jobs:
 
   draw-layout:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
 
-      - name: Swith to correnct branch
+      - name: Switch to correct branch
         if: github.event_name == 'pull_request'
         run: |
           git switch ${{ github.head_ref }}
 
-      - name: Install pipx and dependecies
+      - name: Install pipx and dependencies
         uses: liskin/gh-pipx@v1
         with:
           packages: keymap-drawer
@@ -45,7 +47,7 @@ jobs:
         run: |
           git diff --quiet ./images/layout.svg || echo "changed=true" >> $GITHUB_OUTPUT
 
-      - name: Commit laoyout
+      - name: Commit layout
         if: steps.check_diff.outputs.changed == 'true'
         run: |
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
